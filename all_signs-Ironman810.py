@@ -61,4 +61,7 @@ def sign_with_multiple_identities(input_pdf, final_output):
     print(f"Success! Report fully signed by all three parties: {final_output}")
 
 if __name__ == "__main__":
-    sign_with_multiple_identities("ABCD121-FT-000128_merged.pdf", "Final_MultiParty_Signed.pdf")
+    for i in range(1,14):
+        sign_with_multiple_identities("{i}.pdf", "Final_MultiParty_Signed{i}.pdf")
+
+    
