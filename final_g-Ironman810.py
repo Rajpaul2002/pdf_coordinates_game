@@ -35,7 +35,7 @@ def get_verified_shells(pdf_path):
             "CLIENT":         shells[2] if len(shells) > 2 else None
         }
     
-ans=get_verified_shells("CWI.pdf")
+ans=get_verified_shells("1.pdf")
 print(ans)
 
 

@@ -3,7 +3,7 @@ from pyhanko.pdf_utils.incremental_writer import IncrementalPdfFileWriter
 from pyhanko.sign import signers, fields
 from pyhanko.stamp import TextStampStyle
 # from final_g import get_verified_shells
-from final_g import get_verified_shells
+from get_coordinates import get_verified_shells
 
 def sign_with_multiple_identities(input_pdf, final_output):
     coords_map = get_verified_shells(input_pdf)
@@ -61,7 +61,7 @@ def sign_with_multiple_identities(input_pdf, final_output):
     print(f"Success! Report fully signed by all three parties: {final_output}")
 
 if __name__ == "__main__":
-    for i in range(1,14):
-        sign_with_multiple_identities("{i}.pdf", "Final_MultiParty_Signed{i}.pdf")
+    for i in range(2,14):
+        sign_with_multiple_identities(str(i)+".pdf", "Final_MultiParty_Signed"+str(i)+".pdf")
 
     

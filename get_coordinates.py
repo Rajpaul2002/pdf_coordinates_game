@@ -158,7 +158,9 @@ def get_verified_shells(pdf_path):
 # Run
 # --------------------------------------------------
 if __name__ == "__main__":
-    result = get_verified_shells("Support_Fitup_Report.pdf")
+    for i in range(2,14):
+        result=get_verified_shells(str(i)+".pdf")
+        print(result,i)
 
     print("\nDetected signature boxes:")
     for k, v in result.items():

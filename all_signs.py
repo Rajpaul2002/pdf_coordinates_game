@@ -60,8 +60,10 @@ def sign_with_multiple_identities(input_pdf, final_output):
     print(f"Success! Report fully signed by all three parties: {final_output}")
 
 if __name__ == "__main__":
-    sign_with_multiple_identities("Support_Fitup_Report.pdf", "Final_MultiParty_Signed.pdf")
+    for i in range(2,14):
+        sign_with_multiple_identities(str(i)+".pdf", "Final_MultiParty_Signed"+str(i)+".pdf")
 
+        
 # from pyhanko.pdf_utils.incremental_writer import IncrementalPdfFileWriter
 # from pyhanko.sign import signers, fields
 # from pyhanko.sign.signers import PdfSigningSettings

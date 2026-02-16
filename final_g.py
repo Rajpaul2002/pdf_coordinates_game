@@ -36,5 +36,8 @@ def get_verified_shells(pdf_path):
             "CLIENT":         shells[2] if len(shells) > 2 else None
         }
    
-ans=get_verified_shells("ABCD121-FT-000128_merged.pdf")
-print(ans)
+# ans=get_verified_shells("ABCD121-FT-000128_merged.pdf")
+# print(ans)
+for i in range(1,14):
+    ans=get_verified_shells(str(i)+".pdf")
+    print(ans)

@@ -55,4 +55,5 @@ def extract_and_verify_empty_shells(pdf_path):
                 print(f"Empty Shell {verified_count:<3} | {round(rect.x0, 2):<8} | {round(rect.y0, 2):<8} | {round(rect.width, 2):<8} | {round(rect.height, 2):<8}")
 
 if __name__ == "__main__":
-    extract_and_verify_empty_shells("project_getting_coordinates.pdf")
+    for i in range(2,14):
+        extract_and_verify_empty_shells(str(i)+".pdf")
